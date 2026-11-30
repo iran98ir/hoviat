@@ -880,13 +880,8 @@
             font-weight: 700;
         }
 
-        .checkbox-group input[type="checkbox"]:disabled + span {
-            color: #999;
-            cursor: not-allowed;
-        }
-
         .checkbox-group label.disabled {
-            opacity: 0.5;
+            opacity: 0.4;
             cursor: not-allowed;
             pointer-events: none;
         }
@@ -1094,7 +1089,6 @@
             </p>
             <ul class="guarantee-list">
                 <li>ریسک مالی با ماست، نه با تو.</li>
-                <li>تا وقتی به نتیجه نرسی، هیچ پولی پرداخت نمی‌کنی.</li>
             </ul>
             <p class="guarantee-conclusion">ما به مسیرمان مطمئن هستیم</p>
             <button class="btn btn-primary" onclick="openModal()">همین حالا پرونده‌ات رو بررسی کن 🎯</button>
@@ -1350,7 +1344,7 @@
             <div class="faq-item">
                 <div class="faq-question">❓ اگر سوءسابقه یا انگشت‌نگاری دارم؟</div>
                 <div class="faq-answer">
-                    <p>در صورت داشتن سوءسابقه نزد مراجع انتظامی یا سوابق پناهندگی بین‌المللی، امکان پذیرش پرونده وجود ندارد. اگر درباره وضعیت خود تردید دارید، شرایط‌تان را رایگان بررسی کنید.</p>
+                    <p>در صورت داشتن سوءسابقه نزد مراجع انتظامی یا سوابق پناهندگی بین‌المللی، امکان پذیرش پرونده وجود ندارد. اگر درباره وضعیت خود تردید دارید، شرایط‌ خود را بررسی کنید.</p>
                 </div>
             </div>
 
@@ -1471,22 +1465,22 @@
                 </div>
                 
                 <div class="form-group">
-                    <label>مدارک هویتی فعلی شما چیست؟ * <span style="font-size:14px; color:#7F8C8D; font-weight:500;">(حداکثر ۳ مورد)</span></label>
+                    <label>مدارک هویتی فعلی شما چیست؟ * <span class="form-hint" style="display:inline; font-weight:500;">(حداقل ۱ و حداکثر ۳ مورد)</span></label>
                     <div class="checkbox-group" id="currentDocGroup">
-                        <label><input type="checkbox" name="currentDoc" value="کارت آمایش"> کارت آمایش</label>
+                        <label><input type="checkbox" name="currentDoc" value="کارت آمایش"> <span>کارت آمایش</span></label>
                         <div class="conditional-field" id="amayeshDetailField">
                             <label for="amayeshDetail">نوع کارت آمایش خود را ذکر کنید *</label>
                             <input type="text" id="amayeshDetail" name="amayeshDetail" placeholder="مثلاً: کارت آمایش ۱۹">
                         </div>
-                        <label><input type="checkbox" name="currentDoc" value="اقامتی"> اقامتی</label>
-                        <label><input type="checkbox" name="currentDoc" value="وضعیتی"> وضعیتی</label>
-                        <label><input type="checkbox" name="currentDoc" value="سرشماری"> سرشماری</label>
-                        <label><input type="checkbox" name="currentDoc" value="پناهنده (سازمان مللی)"> پناهنده (سازمان مللی)</label>
-                        <label><input type="checkbox" name="currentDoc" value="تذکره الکترونیک"> تذکره الکترونیک</label>
-                        <label><input type="checkbox" name="currentDoc" value="پاسپورت با انگشت‌نگاری"> پاسپورت با انگشت‌نگاری</label>
-                        <label><input type="checkbox" name="currentDoc" value="پاسپورت بدون انگشت نگاری"> پاسپورت بدون انگشت نگاری</label>
-                        <label><input type="checkbox" name="currentDoc" value="فاقد مدارک هویتی"> فاقد مدارک هویتی</label>
-                        <label><input type="checkbox" name="currentDoc" value="سایر"> سایر</label>
+                        <label><input type="checkbox" name="currentDoc" value="اقامتی"> <span>اقامتی</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="وضعیتی"> <span>وضعیتی</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="سرشماری"> <span>سرشماری</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="پناهنده (سازمان مللی)"> <span>پناهنده (سازمان مللی)</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="تذکره الکترونیک"> <span>تذکره الکترونیک</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="پاسپورت با انگشت‌نگاری"> <span>پاسپورت با انگشت‌نگاری</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="پاسپورت بدون انگشت نگاری"> <span>پاسپورت بدون انگشت نگاری</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="فاقد مدارک هویتی"> <span>فاقد مدارک هویتی</span></label>
+                        <label><input type="checkbox" name="currentDoc" value="سایر"> <span>سایر</span></label>
                         <div class="conditional-field" id="otherDocDetailField">
                             <label for="otherDocDetail">مدرک هویتی خود را شرح دهید *</label>
                             <input type="text" id="otherDocDetail" name="otherDocDetail" placeholder="شرح مدرک هویتی دیگر">
@@ -1510,6 +1504,7 @@
                     <div class="conditional-field" id="fatherDocField">
                         <label>مدارک هویتی پدر شما کدام است؟ *</label>
                         <div class="radio-group" id="fatherDocGroup">
+                            <label><input type="radio" name="fatherDoc" value="شناسنامه ایرانی"> شناسنامه ایرانی</label>
                             <label><input type="radio" name="fatherDoc" value="کارت آمایش"> کارت آمایش</label>
                             <label><input type="radio" name="fatherDoc" value="اقامتی"> اقامتی</label>
                             <label><input type="radio" name="fatherDoc" value="وضعیتی"> وضعیتی</label>
@@ -1540,6 +1535,7 @@
                     <div class="conditional-field" id="motherDocField">
                         <label>مدارک هویتی مادر شما کدام است؟ *</label>
                         <div class="radio-group" id="motherDocGroup">
+                            <label><input type="radio" name="motherDoc" value="شناسنامه ایرانی"> شناسنامه ایرانی</label>
                             <label><input type="radio" name="motherDoc" value="کارت آمایش"> کارت آمایش</label>
                             <label><input type="radio" name="motherDoc" value="اقامتی"> اقامتی</label>
                             <label><input type="radio" name="motherDoc" value="وضعیتی"> وضعیتی</label>
@@ -1563,6 +1559,7 @@
                     <div class="conditional-field" id="spouseDocField">
                         <label>مدارک هویتی همسر شما کدام است؟ *</label>
                         <div class="radio-group" id="spouseDocGroup">
+                            <label><input type="radio" name="spouseDoc" value="شناسنامه ایرانی"> شناسنامه ایرانی</label>
                             <label><input type="radio" name="spouseDoc" value="کارت آمایش"> کارت آمایش</label>
                             <label><input type="radio" name="spouseDoc" value="اقامتی"> اقامتی</label>
                             <label><input type="radio" name="spouseDoc" value="وضعیتی"> وضعیتی</label>
@@ -1680,6 +1677,7 @@
 
         history.pushState(null, '', window.location.pathname);
 
+        const MAX_CURRENT_DOCS = 3;
         const currentDocCheckboxes = document.querySelectorAll('input[name="currentDoc"]');
         const amayeshDetailField = document.getElementById('amayeshDetailField');
         const otherDocDetailField = document.getElementById('otherDocDetailField');
@@ -1698,8 +1696,6 @@
         const spouseDocField = document.getElementById('spouseDocField');
         const childrenCountField = document.getElementById('childrenCountField');
         const childrenActionField = document.getElementById('childrenActionField');
-
-        const MAX_CURRENT_DOCS = 3;
 
         function toggleField(field, shouldShow) {
             if (shouldShow) {
@@ -1727,12 +1723,13 @@
         function updateCurrentDocLimit() {
             const checkedCount = document.querySelectorAll('input[name="currentDoc"]:checked').length;
             currentDocCheckboxes.forEach(checkbox => {
+                const label = checkbox.closest('label');
                 if (!checkbox.checked && checkedCount >= MAX_CURRENT_DOCS) {
                     checkbox.disabled = true;
-                    checkbox.closest('label').classList.add('disabled');
+                    label.classList.add('disabled');
                 } else {
                     checkbox.disabled = false;
-                    checkbox.closest('label').classList.remove('disabled');
+                    label.classList.remove('disabled');
                 }
             });
         }
@@ -1987,4 +1984,4 @@
     </script>
 
 </body>
-  </html>
+    </html>
