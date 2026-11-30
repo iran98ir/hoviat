@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدور شناسنامه | بررسی شرایط | مسیر قانونی</title>
+    <meta name="description" content="اگر به دنبال شناسنامه معتبر و قانونی هستید، شاید مسیر آن نزدیک‌تر از چیزی است که فکر می‌کنید. بررسی شرایط شما.">
+    <meta property="og:title" content="صدور شناسنامه | بررسی شرایط">
+    <meta property="og:description" content="اگر به دنبال شناسنامه معتبر و قانونی هستید، شاید مسیر آن نزدیک‌تر از چیزی است که فکر می‌کنید.">
+    <meta property="og:type" content="website">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6C5CE7;
+            --primary-dark: #5A4BD1;
+            --primary-light: #F0EEFF;
+            --accent: #FD79A8;
+            --accent-dark: #E85D8A;
+            --accent-light: #FFF0F6;
+            --gold: #D4AF37;
+            --gold-dark: #B8941E;
+            --gold-light: #FDF8E8;
+            --dark: #1A1A1A;
+            --white: #FFFFFF;
+            --cream: #FDFDFE;
+            --gray: #555555;
+            --light-gray: #888888;
+            --red: #C0392B;
+            --red-light: #FFF0F0;
+            --green: #27AE60;
+            --green-light: #E8F8EF;
+            --success: #2ecc71;
+            --success-light: #E8F8EF;
+        }
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.9;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 560px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.7s ease forwards;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(0.95); }
+        }
+
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(60px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes successPop {
+            0% { transform: scale(0.8); opacity: 0; }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            right: 0;
+            left: 0;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            font-size: 20px;
+            font-weight: 900;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+            line-height: 1.7;
+        }
+
+        .hero {
+            background: linear-gradient(160deg, var(--primary-light) 0%, #FFFFFF 40%, var(--accent-light) 70%, var(--cream) 100%);
+            text-align: center;
+            padding: 40px 24px 30px;
+        }
+
+        .review-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            color: var(--accent-dark);
+            margin-bottom: 15px;
+            width: fit-content;
+            margin-right: 0;
+            margin-left: auto;
+            text-align: right;
+        }
+
+        .review-badge .live-dot {
+            width: 10px;
+            height: 10px;
+            background: #25D366;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+            flex-shrink: 0;
+        }
+
+        .review-number {
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--accent-dark);
+        }
+
+        .badge-trust {
+            display: inline-block;
+            background: var(--white);
+            color: var(--accent-dark);
+            padding: 6px 12px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            border: 2px solid var(--accent);
+            box-shadow: 0 2px 10px rgba(253, 121, 168, 0.15);
+        }
+
+        .badge-trust .plus {
+            font-size: 14px;
+            display: inline-block;
+            margin-right: 2px;
+        }
+
+        .badge-trust .number {
+            font-size: 14px;
+            display: inline-block;
+        }
+
+        .hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            line-height: 1.7;
+            margin-bottom: 14px;
+            color: var(--primary-dark);
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--dark);
+            margin-bottom: 14px;
+            line-height: 1.8;
+        }
+
+        .hero-text {
+            font-size: 22px;
+            color: var(--gray);
+            margin-bottom: 24px;
+            font-weight: 500;
+            line-height: 1.9;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px 24px;
+            font-size: 22px;
+            font-weight: 900;
+            font-family: 'Vazirmatn', sans-serif;
+            border: none;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            text-align: center;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+            color: white;
+            box-shadow: 0 6px 25px rgba(253, 121, 168, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(253, 121, 168, 0.5);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 6px 25px rgba(108, 92, 231, 0.35);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(108, 92, 231, 0.5);
+        }
+
+        .hero-note {
+            font-size: 21px;
+            color: var(--gray);
+            margin-top: 8px;
+            font-weight: 500;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 22px;
+            padding: 26px 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.04);
+            border: 1px solid #E8ECEF;
+        }
+
+        .section-title {
+            font-size: 26px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            color: var(--primary-dark);
+        }
+
+        .capacity-card {
+            background: var(--gold-light);
+            border: 2px solid var(--gold);
+            border-radius: 18px;
+            padding: 22px 18px;
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .capacity-title {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--gold-dark);
+            margin-bottom: 10px;
+        }
+
+        .capacity-text {
+            font-size: 22px;
+            color: var(--gray);
+            line-height: 2;
+        }
+
+        .explanation-text {
+            font-size: 24px;
+            color: var(--dark);
+            line-height: 2.1;
+            text-align: right;
+            margin-bottom: 14px;
+        }
+
+        .explanation-list {
+            list-style: none;
+            padding: 0;
+            margin: 14px 0;
+        }
+
+        .explanation-list li {
+            font-size: 24px;
+            padding: 8px 0;
+            padding-right: 30px;
+            position: relative;
+            line-height: 2;
+            color: var(--dark);
+        }
+
+        .explanation-list li::before {
+            content: '•';
+            position: absolute;
+            right: 0;
+            color: var(--accent);
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .guarantee-card {
+            background: var(--white);
+            border: 3px solid var(--accent);
+            border-radius: 22px;
+            padding: 26px 20px;
+            text-align: center;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 25px rgba(253, 121, 168, 0.15);
+        }
+
+        .guarantee-icon {
+            font-size: 55px;
+            margin-bottom: 12px;
+        }
+
+        .guarantee-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--accent-dark);
+            margin-bottom: 14px;
+        }
+
+        .guarantee-text {
+            font-size: 24px;
+            color: var(--gray);
+            line-height: 2;
+            text-align: right;
+        }
+
+        .guarantee-text-highlight {
+            font-size: 26px;
+            font-weight: 900;
+            color: var(--accent-dark);
+            background: var(--accent-light);
+            padding: 8px 16px;
+            border-radius: 12px;
+            display: inline-block;
+            margin: 8px 0;
+            text-align: center;
+            width: 100%;
+        }
+
+        .guarantee-list {
+            list-style: none;
+            padding: 0;
+            margin: 14px 0;
+            text-align: right;
+        }
+
+        .guarantee-list li {
+            font-size: 23px;
+            padding: 8px 0;
+            padding-right: 30px;
+            position: relative;
+            line-height: 1.9;
+            color: var(--dark);
+        }
+
+        .guarantee-list li::before {
+            content: '✅';
+            position: absolute;
+            right: 0;
+            font-size: 21px;
+        }
+
+        .guarantee-conclusion {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--accent-dark);
+            text-align: center;
+            margin-top: 8px;
+        }
+
+        .feature-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px 14px;
+            background: var(--cream);
+            border-radius: 16px;
+            margin-bottom: 12px;
+            border: 1px solid #E8ECEF;
+            transition: all 0.3s;
+        }
+
+        .feature-icon {
+            font-size: 42px;
+            flex-shrink: 0;
+            line-height: 1;
+        }
+
+        .feature-text h4 {
+            font-size: 22px;
+            font-weight: 900;
+            margin-bottom: 6px;
+            color: var(--primary-dark);
+        }
+
+        .feature-text p {
+            font-size: 21px;
+            color: var(--gray);
+            line-height: 1.9;
+        }
+
+        .conclusion-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--accent-dark);
+            margin-top: 20px;
+            line-height: 1.7;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 14px;
+            padding: 16px 14px;
+            background: var(--accent-light);
+            border-radius: 16px;
+            border: 1px solid #FDE0EA;
+        }
+
+        .step-number {
+            width: 46px;
+            height: 46px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 23px;
+            font-weight: 900;
+            flex-shrink: 0;
+        }
+
+        .step-content h4 {
+            font-size: 22px;
+            font-weight: 900;
+            margin-bottom: 6px;
+            color: var(--primary-dark);
+        }
+
+        .step-content p {
+            font-size: 21px;
+            color: var(--gray);
+            line-height: 1.9;
+        }
+
+        .story-card {
+            background: linear-gradient(160deg, var(--accent-light) 0%, #FFFFFF 100%);
+            border: 2px solid #FDE0EA;
+        }
+
+        .story-avatar {
+            width: 70px;
+            height: 70px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 14px;
+        }
+
+        .story-text {
+            font-size: 23px;
+            color: var(--dark);
+            font-style: italic;
+            text-align: center;
+            line-height: 2.1;
+        }
+
+        .story-stars {
+            color: var(--gold);
+            font-size: 25px;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 18px 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+            border: 1px solid #E8ECEF;
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            flex-shrink: 0;
+        }
+
+        .testimonial-avatar.female {
+            background: var(--accent-light);
+        }
+
+        .testimonial-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--dark);
+        }
+
+        .testimonial-city {
+            font-size: 17px;
+            color: var(--gray);
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            font-size: 18px;
+        }
+
+        .testimonial-text {
+            font-size: 21px;
+            color: var(--gray);
+            line-height: 2;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border: 2px solid #E8ECEF;
+            border-radius: 16px;
+            margin-bottom: 12px;
+            padding: 0;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item.active {
+            border-color: var(--accent);
+            box-shadow: 0 4px 20px rgba(253, 121, 168, 0.1);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 21px;
+            font-weight: 900;
+            padding: 16px 14px;
+            user-select: none;
+            line-height: 1.8;
+            color: var(--dark);
+            transition: all 0.3s;
+            background: var(--white);
+        }
+
+        .faq-question:hover {
+            background: var(--accent-light);
+        }
+
+        .faq-item.active .faq-question {
+            background: var(--accent-light);
+            color: var(--primary-dark);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 26px;
+            color: var(--accent);
+            margin-right: 12px;
+            flex-shrink: 0;
+            font-weight: normal;
+            transition: transform 0.3s;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--accent-light);
+        }
+
+        .faq-item.active .faq-question::after {
+            content: '−';
+            transform: rotate(180deg);
+            background: var(--accent);
+            color: white;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            font-size: 22px;
+            color: var(--gray);
+            line-height: 2.1;
+            padding: 0 14px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 10000px;
+            padding-top: 0;
+            padding-bottom: 16px;
+        }
+
+        .faq-answer ul {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0;
+        }
+
+        .faq-answer ul li {
+            padding: 6px 0;
+            padding-right: 24px;
+            position: relative;
+            line-height: 2;
+            font-size: 22px;
+        }
+
+        .faq-answer ul li::before {
+            content: '✅';
+            position: absolute;
+            right: 0;
+            font-size: 18px;
+        }
+
+        .cta-card {
+            background: var(--white);
+            border: 3px solid var(--accent);
+            border-radius: 22px;
+            padding: 26px 20px;
+            text-align: center;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 25px rgba(253, 121, 168, 0.15);
+        }
+
+        .cta-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            margin-bottom: 14px;
+            line-height: 1.8;
+        }
+
+        .cta-text {
+            font-size: 24px;
+            color: var(--gray);
+            line-height: 2;
+            text-align: right;
+        }
+
+        .cta-conclusion {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--accent-dark);
+            margin-top: 14px;
+            text-align: center;
+        }
+
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+        }
+
+        .modal-overlay.show {
+            display: flex;
+        }
+
+        .modal-content {
+            background: linear-gradient(160deg, #FFFFFF 0%, #F8FFF9 50%, #F0FFF4 100%);
+            border-radius: 0;
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            max-height: 100vh;
+            overflow-y: auto;
+            animation: modalIn 0.4s ease;
+            position: relative;
+            border: none;
+            padding: 20px 24px 30px;
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            position: sticky;
+            top: 0;
+            background: linear-gradient(160deg, #FFFFFF 0%, #F8FFF9 50%, #F0FFF4 100%);
+            z-index: 10;
+            padding: 10px 0;
+            border-bottom: 2px solid #E0F0E5;
+            flex-direction: row-reverse;
+        }
+
+        .modal-header-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            text-align: right;
+            line-height: 1.4;
+        }
+
+        .modal-close {
+            width: 44px;
+            height: 44px;
+            background: #FFFFFF;
+            border: 2px solid #E0E0E0;
+            border-radius: 50%;
+            font-size: 22px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            transition: all 0.3s;
+            z-index: 10;
+            font-weight: bold;
+            line-height: 1;
+            padding: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+        }
+
+        .modal-close:hover {
+            background: #FFE0E0;
+            color: #C0392B;
+            border-color: #C0392B;
+            transform: rotate(90deg);
+            box-shadow: 0 4px 15px rgba(192, 57, 43, 0.2);
+        }
+
+        .modal-title {
+            font-size: 22px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: var(--primary-dark);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+            background: #FFFFFF;
+            padding: 16px 14px;
+            border-radius: 14px;
+            border: 2px solid #E8F0EA;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        .form-group:hover {
+            border-color: #A8D5B5;
+            box-shadow: 0 2px 10px rgba(46, 204, 113, 0.06);
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #2C3E50;
+            line-height: 1.6;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 16px 15px;
+            font-size: 20px;
+            font-family: 'Vazirmatn', sans-serif;
+            border: 2px solid #D0E0D5;
+            border-radius: 12px;
+            outline: none;
+            transition: border 0.3s, box-shadow 0.3s;
+            background: #FFFFFF;
+            color: var(--dark);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 90px;
+            line-height: 1.8;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #2ECC71;
+            box-shadow: 0 0 0 4px rgba(46, 204, 113, 0.12);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #999999;
+        }
+
+        .form-hint {
+            font-size: 14px;
+            color: #7F8C8D;
+            margin-top: 4px;
+            line-height: 1.7;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 4px 0;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 0;
+            padding: 10px 12px;
+            border-radius: 10px;
+            transition: background 0.3s;
+            border: 1px solid #F0F0F0;
+            background: #FAFAFA;
+            line-height: 1.6;
+        }
+
+        .radio-group label:hover,
+        .checkbox-group label:hover {
+            background: #F0FFF4;
+            border-color: #A8D5B5;
+        }
+
+        .radio-group input[type="radio"],
+        .checkbox-group input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            accent-color: #2ECC71;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .conditional-field {
+            display: none;
+            margin-top: 12px;
+            padding: 14px;
+            background: #F8FFF9;
+            border-radius: 12px;
+            border: 1px solid #D0E8D5;
+            animation: fadeInUp 0.3s ease;
+        }
+
+        .conditional-field.show {
+            display: block;
+        }
+
+        .checkbox-group input[type="checkbox"]:checked + span,
+        .radio-group input[type="radio"]:checked + span {
+            color: #1A7A3A;
+            font-weight: 700;
+        }
+
+        .checkbox-group input[type="checkbox"]:disabled + span {
+            color: #999;
+            cursor: not-allowed;
+        }
+
+        .checkbox-group label.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        .form-submit-btn {
+            background: linear-gradient(90deg, #2ECC71, #27AE60);
+            color: white;
+            box-shadow: 0 6px 25px rgba(46, 204, 113, 0.35);
+            font-size: 24px;
+            padding: 18px 24px;
+            margin-top: 10px;
+            border-radius: 16px;
+        }
+
+        .form-submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(46, 204, 113, 0.45);
+        }
+
+        .success-message {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #FFFFFF;
+            border: 3px solid #2ECC71;
+            border-radius: 20px;
+            padding: 30px 25px;
+            text-align: center;
+            z-index: 3000;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            animation: successPop 0.5s ease;
+            max-width: 90%;
+            width: 420px;
+            font-size: 26px;
+            line-height: 2;
+            font-weight: 900;
+            color: #1A7A3A;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .success-message .success-icon {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .success-message .success-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #1A7A3A;
+            margin-bottom: 8px;
+        }
+
+        .success-message .success-text {
+            font-size: 22px;
+            color: #555;
+            line-height: 1.9;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            width: 62px;
+            height: 62px;
+            background: linear-gradient(135deg, #25D366, #1DA851);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5), 0 0 0 2px rgba(255, 255, 255, 0.3) inset;
+            z-index: 999;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            animation: floatPulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes floatPulse {
+            0% { box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5), 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6), 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5), 0 0 0 0 rgba(37, 211, 102, 0.4); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.6), 0 0 0 2px rgba(255, 255, 255, 0.5) inset;
+            animation-play-state: paused;
+        }
+
+        .whatsapp-float svg {
+            width: 36px;
+            height: 36px;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px 16px;
+            font-size: 18px;
+            color: var(--gray);
+            line-height: 2;
+            border-top: 2px solid #E8ECEF;
+            margin-top: 8px;
+        }
+
+        .footer a {
+            color: var(--accent-dark);
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .footer-disclaimer {
+            font-size: 16px;
+            color: var(--light-gray);
+            margin-top: 8px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 380px) {
+            .hero-title { font-size: 27px; }
+            .hero-subtitle { font-size: 22px; }
+            .hero-text { font-size: 22px; }
+            .section-title { font-size: 24px; }
+            .btn { font-size: 20px; padding: 16px 18px; }
+            .faq-question { font-size: 19px; }
+            .faq-answer,
+            .explanation-text,
+            .explanation-list li,
+            .guarantee-text,
+            .guarantee-list li,
+            .cta-text,
+            .story-text,
+            .testimonial-text { font-size: 21px; }
+            .feature-text h4,
+            .step-content h4 { font-size: 20px; }
+            .feature-text p,
+            .step-content p { font-size: 19px; }
+            .review-badge { font-size: 14px; }
+            .review-number { font-size: 18px; }
+            .radio-group label,
+            .checkbox-group label { font-size: 17px; }
+            .form-group label { font-size: 18px; }
+            .modal-content { padding: 16px 14px 20px; }
+            .modal-header-title { font-size: 20px; }
+            .modal-close { width: 38px; height: 38px; font-size: 18px; }
+            .success-message { font-size: 22px; width: 95%; }
+            .whatsapp-float { width: 54px; height: 54px; font-size: 26px; bottom: 15px; left: 15px; }
+            .whatsapp-float svg { width: 30px; height: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sticky-bar">
+        برای هر کاری به شناسنامه نیاز داری<br>
+        برای گرفتن شناسنامه به ما نیاز داری
+    </div>
+
+    <section class="hero">
+        <div class="review-badge fade-in">
+            <span class="live-dot"></span>
+            <span><span class="review-number" id="liveReviewNumber">۱۵</span> نفر در حال مشاهده سایت هستند</span>
+        </div>
+        
+        <div class="badge-trust fade-in"><span class="number">۱۲۰</span><span class="plus">+</span> پرونده موفق</div>
+        
+        <h1 class="hero-title fade-in">
+            میدونی خیلی ها دارن بی سر و صدا شناسنامه میگیرن ؟
+        </h1>
+        <p class="hero-subtitle fade-in">
+            خیلی‌ها شرایطشو دارن ولی خبر ندارن!
+        </p>
+        <p class="hero-text fade-in">
+            فقط کافیه همه مطالب رو بخونی و به ما بگی تا شرایطت بررسی بشه
+        </p>
+        <button class="btn btn-primary fade-in" onclick="openModal()">بررسی شرایط من 🎯</button>
+        <button class="btn btn-secondary fade-in" onclick="openModal()">مشاوره فوری در واتساپ 💬</button>
+        <p class="hero-note">بدون هزینه اولیه، مراحل آسان، قابل استعلام</p>
+    </section>
+
+    <div class="container">
+
+        <div class="capacity-card fade-in">
+            <div class="capacity-title">⚠️ پذیرش پرونده جدید محدود است</div>
+            <p class="capacity-text">
+                هر پرونده شناسنامه نیاز به بررسی دقیق و پیگیری مستمر دارد.
+                <br>ما هر ماه تعداد محدودی پرونده می‌پذیریم.
+                <br><strong>اگر پرونده‌ات را جدی می‌دانی، همین حالا اقدام کن.</strong>
+            </p>
+        </div>
+
+        <div class="guarantee-card fade-in">
+            <div class="guarantee-icon">🛡️</div>
+            <div class="guarantee-title">ضمانت ما</div>
+            <p class="guarantee-text guarantee-text-highlight">
+                اگر تلاش ما به صدور شناسنامه ختم نشود، هیچ هزینه‌ای از شما دریافت نخواهد شد.
+            </p>
+            <ul class="guarantee-list">
+                <li>ریسک مالی با ماست، نه با تو.</li>
+                <li>تا وقتی به نتیجه نرسی، هیچ پولی پرداخت نمی‌کنی.</li>
+            </ul>
+            <p class="guarantee-conclusion">ما به مسیرمان مطمئن هستیم</p>
+            <button class="btn btn-primary" onclick="openModal()">همین حالا پرونده‌ات رو بررسی کن 🎯</button>
+        </div>
+
+        <section class="card fade-in">
+            <p class="explanation-text">
+                اگر به دنبال شناسنامه‌ای معتبر، واقعی و قابل استعلام هستید، لازم است بدانید که مسیرهای متفاوتی برای اخذ شناسنامه وجود داره
+            </p>
+            <p class="explanation-text">
+                اما مشکل اینجاست:
+            </p>
+            <ul class="explanation-list">
+                <li>اکثر مردم نمی‌دانند قانون چه حقی برایشان قائل شده</li>
+                <li>کسانی هم که می‌دانند، درگیر پیچیدگی‌های اداری می‌شوند</li>
+                <li>و در نهایت، خیلی‌ها بی‌نتیجه رها می‌کنند</li>
+            </ul>
+            <p class="explanation-text">
+                ما اینجا هستیم تا این مسیر را برایت ساده کنیم.
+            </p>
+        </section>
+
+        <section class="card fade-in">
+            <h2 class="section-title">چرا این فرصت رو از دست می‌دی؟ 🤔</h2>
+            <div class="feature-card">
+                <span class="feature-icon">💡</span>
+                <div class="feature-text">
+                    <h4>۹۰٪ افراد نمی‌دونن</h4>
+                    <p>قانون برای دریافت شناسنامه راهکار روشن داره</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">😰</span>
+                <div class="feature-text">
+                    <h4>پیچیدگی اداری</h4>
+                    <p>فرآیند ثبت احوال پیچیده است و خیلی‌ها نمی‌دونن از کجا شروع کنن</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">✅</span>
+                <div class="feature-text">
+                    <h4>هویت ، حق طبیعی هر انسانی است</h4>
+                    <p>این یه حق طبیعیه که قانون برای هر انسانی قائل شده</p>
+                </div>
+            </div>
+            <p class="conclusion-text">شاید تو هم جزو واجدین شرایط باشی! 🎯</p>
+            <button class="btn btn-primary" onclick="openModal()">می‌خوام پرونده‌ام بررسی بشه 🚀</button>
+        </section>
+
+        <section class="card fade-in">
+            <h2 class="section-title">ما چطور کمکت می‌کنیم؟ 🤝</h2>
+            <div class="step-item">
+                <div class="step-number">۱</div>
+                <div class="step-content">
+                    <h4>📋 بررسی وضعیت متقاضی</h4>
+                    <p>مدارک و اطلاعاتت رو بررسی می‌کنیم و نتیجه رو می‌گیم</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">۲</div>
+                <div class="step-content">
+                    <h4>📑 تکمیل مدارک</h4>
+                    <p>در جمع‌آوری و آماده‌سازی مدارک واقعی کنارت هستیم</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">۳</div>
+                <div class="step-content">
+                    <h4>🏛️ پیگیری اداری</h4>
+                    <p>تمام مکاتبات و پیگیری‌های ثبت احوال را انجام می‌دهیم</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-number">۴</div>
+                <div class="step-content">
+                    <h4>📜 صدور شناسنامه</h4>
+                    <p>تا دریافت شناسنامه معتبر کنارت هستیم</p>
+                </div>
+            </div>
+            <p class="conclusion-text" style="color: var(--accent-dark);">این کار شدنی است. قانون این حق را برای تو قائل شده. 💪</p>
+            <button class="btn btn-primary" onclick="openModal()">همین الان شروع کن 💪</button>
+        </section>
+
+        <section class="card story-card fade-in">
+            <h2 class="section-title">قصه واقعی موفقیت 🌟</h2>
+            <div class="story-avatar">📜</div>
+            <p class="story-text">
+                «آقای رحیمی، ۲۸ ساله، سال‌ها بدون شناسنامه زندگی می‌کرد. فکر نمی‌کرد بشه شناسنامه بگیره. با تحقیق و بررسی و تماس با ما متوجه شد شرایطش رو داره. الان ۱۰ ماهه شناسنامه ایرانی گرفته و هنوز باور نمی‌کنه...»
+            </p>
+            <div class="story-stars">⭐⭐⭐⭐⭐</div>
+        </section>
+
+        <section class="card fade-in">
+            <h2 class="section-title">مشتریان چی می‌گن؟ 💬</h2>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">👨</div>
+                    <div>
+                        <div class="testimonial-name">محمد از زاهدان</div>
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">باورم نمی‌شد اینقدر دقیق پیگیری کنن! همه مراحل رو خودشون انجام دادن.</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">👨</div>
+                    <div>
+                        <div class="testimonial-name">علی از مشهد</div>
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">بعد از ۱۵ سال بی‌هویتی، بالاخره شناسنامه گرفتم. بهترین تصمیم زندگیم بود.</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar female">👩</div>
+                    <div>
+                        <div class="testimonial-name">مریم از تهران</div>
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">از روز اول همه‌چیز شفاف بود. بدون هیچ هزینه اضافه‌ای شناسنامه‌مو گرفتم.</p>
+            </div>
+        </section>
+
+        <section class="card fade-in">
+            <h2 class="section-title">نکات بسیار مهم</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">📋 مسیر اول اخذ شناسنامه: نوزادان و خردسالان</div>
+                <div class="faq-answer">
+                    <p>اگر پدر و مادر ایرانی هستند و فرزندشان در بیمارستان یا مراکز درمانی معتبر به دنیا آمده، ثبت شناسنامه نوزاد با ارائه گواهی تولد و مدارک شناسایی والدین و شهادت والدین انجام می‌شود.</p>
+                    <br>
+                    <p>برای این مسیر، اصلاً نیازی به مراجعه به ما نیست و شما می‌توانید خودتان با مراجعه به اداره ثبت احوال یا دفاتر پیشخوان دولت، مراحل کار را ادامه دهید.</p>
+                    <br>
+                    <p>بدیهی است که این مسیر شامل حال اتباع نخواهد بود.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">📋 مسیر دوم اخذ شناسنامه: فرزندان مادر ایرانی و پدر غیرایرانی</div>
+                <div class="faq-answer">
+                    <p>طبق قانونی که در سال‌های اخیر به تصویب مجلس شورای اسلامی رسیده، فرزندانی که مادر ایرانی و پدر غیرایرانی دارند، می‌توانند از طریق مادر برای دریافت شناسنامه ایرانی اقدام کنند.</p>
+                    <br>
+                    <p>این مسیر ممکن است زمان‌بر باشد، اما با تنظیم یک پرونده دقیق و کامل، می‌توان روند آن را کوتاه‌تر کرد.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">📋 مسیر سوم اخذ شناسنامه: بزرگسالانی که ادعای ایرانی بودن دارند ⭐</div>
+                <div class="faq-answer">
+                    <p>بسیاری از افراد بزرگسال، چه یک شهروند زاهدانی باشد، چه یک هم‌تبار مشهدی، و یا از هر نقطه دیگری از این سرزمین، ممکن است به دلایل مختلف فاقد شناسنامه باشند.</p>
+                    <br>
+                    <p>قانون برای این افراد نیز راهکار روشنی پیش‌بینی کرده است.</p>
+                    <br>
+                    <p>فرض کنید فردی به اداره ثبت احوال مراجعه می‌کند و ادعا می‌کند که ایرانی‌تبار است.</p>
+                    <br>
+                    <p>اولین اقدامی که کارشناسان از او می‌خواهند، ارائه گواهی تولد و همچنین حضور پدر و مادر برای شهادت دادن است؛ پدر و مادری که باید خودشان شناسنامه و کارت ملی ایرانی داشته باشند.</p>
+                    <br>
+                    <p>اما اگر متقاضی ادعا کند که پدر و مادرش ایرانی بوده‌اند اما در قید حیات نیستند، قانون راه‌های دیگری را در نظر گرفته است.</p>
+                    <br>
+                    <p>در زمان فقدان پدر و مادر، به جای شهادت والدین، می‌توان از استشهادنامه جمعی از معتمدین و مطلعین به عنوان سند هویتی استفاده کرد.</p>
+                    <br>
+                    <p>نکته مهم اینجاست که طبق قانون، اداره ثبت احوال مرجع اول رسیدگی به چنین پرونده‌هایی است و اختیار تصمیم‌گیری و صدور شناسنامه را دارد.</p>
+                    <br>
+                    <p>اما در عمل، معمولاً این پرونده‌ها به دادگاه ارجاع داده می‌شوند.</p>
+                    <br>
+                    <p><strong>اینجاست که نقش ما پررنگ می‌شود.</strong></p>
+                    <br>
+                    <p>ما با تشکیل یک پرونده قوی، منظم و کامل، در کنار شما هستیم تا کارشناس مربوطه بتواند بر اساس قوانین موجود، تصمیم درست را همانجا بگیرد.</p>
+                    <br>
+                    <p>همه مدارکی که در این پرونده قرار می‌گیرد باید واقعی و معتبر باشد؛ گواهی زاد باید توسط بیمارستان معتبر با اطلاعات صحیح صادر شده باشد، استشهادیه باید دقیق و قانونی تنظیم شده باشد و یا مدارک پدر و مادری متوفی باید واقعی باشند.</p>
+                    <br>
+                    <p><strong>هیچ مدرک جعلی یا صوری در کار ما راه ندارد.</strong></p>
+                    <br>
+                    <p>این مسیر در عمل ظرافت‌ها و پیچیدگی‌های خاص خودش را دارد و نیازمند دانش تخصصی، پیگیری دقیق و تجربه کافی است.</p>
+                    <br>
+                    <p>و اما مهم‌تر از همه اینکه: <strong>این کار شدنی است. قانون این حق را برای شما قائل شده و مسیر آن باز است.</strong></p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ کار شما شبیه کدام مسیر است؟</div>
+                <div class="faq-answer">
+                    <p>کار ما مشابه <strong>مسیر سوم</strong> است؛ یعنی بزرگسالانی که ادعای ایرانی بودن دارند و به دلایل مختلف فاقد شناسنامه هستند.</p>
+                    <br>
+                    <p>ما با تشکیل یک پرونده قوی، منظم و کامل، در کنار شما هستیم تا کارشناس مربوطه بتواند بر اساس قوانین موجود، تصمیم درست را همانجا بگیرد.</p>
+                    <br>
+                    <p>تمام مدارک باید واقعی و قابل استعلام باشند. هیچ مدرک جعلی یا صوری در کار ما راه ندارد.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ برای من به اشتباه کارت آمایش صادر شده است آیا میتوانم شناسنامه بگیرم ؟</div>
+                <div class="faq-answer">
+                    <p>بله؛ از این بابت نگران نباشید. داشتن مدارکی مانند کارت آمایش، سرشماری، اقامتی و وضعیتی به‌خودی‌خود مانع پیگیری موضوع تابعیت و هویت ایرانی شما نیست.</p>
+                    <br>
+                    <p>این مدارک اصولاً در چارچوب وضعیت اقامتی افراد صادر می‌شوند و ماهیت آن‌ها با شناسنامه و مدارک هویتی ایرانی متفاوت است. این مدارک موقتی هستند و در صورت عدم تمدید، ابطال خواهند شد.</p>
+                    <br>
+                    <p>در صورت صدور شناسنامه، شما دیگر هویت جدید خواهید داشت و دیگر آن فرد سابق با کارت موقتی نیستید.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ چقدر طول می‌کشد؟</div>
+                <div class="faq-answer">
+                    <p>حدود <strong>۹ تا ۱۲ ماه</strong> تا صدور شناسنامه زمان لازم است.</p>
+                    <br>
+                    <p>دلایل:</p>
+                    <ul>
+                        <li>تشکیل و تکمیل پرونده تخصصی و زمان‌بر است</li>
+                        <li>متقاضیان دیگری در نوبت هستند</li>
+                        <li>فرآیندهای اداری ثبت احوال چندین ماه زمان می‌برد</li>
+                    </ul>
+                    <p>بخش قابل‌توجهی از زمان در ثبت احوال و دستگاه‌های مرتبط صرف می‌شود و از اختیار ما خارج است.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ مراحل کار چیست؟</div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>بررسی اولیه شرایط شما</li>
+                        <li>اعلام نتیجه بررسی</li>
+                        <li>تصمیم‌گیری نهایی شما و تکمیل وجه</li>
+                        <li>تکمیل مدارک و تشکیل پرونده</li>
+                        <li>پیگیری اداری</li>
+                        <li>صدور شناسنامه</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ آیا شناسنامه معتبر است؟</div>
+                <div class="faq-answer">
+                    <p>بله. تمام مراحل در چارچوب قوانین ایران و ضوابط ثبت احوال انجام می‌شود. هیچ مدرک جعلی یا صوری استفاده نمی‌شود.</p>
+                    <br>
+                    <p>صدور توسط مرجع قانونی انجام می‌شود و اعتبار آن بر اساس ثبت رسمی در نظام ثبت احوال است.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ اگر مدرکی از پدر و مادر ایرانی ندارم؟</div>
+                <div class="faq-answer">
+                    <p>نداشتن مدارک در ابتدای مسیر، لزوماً پایان راه نیست. ما در شناسایی، جستجو و گردآوری مدارک قابل استناد والدین شما، احراز سکونت و گواهی تولد رسمی همراه‌تان هستیم.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ اگر سوءسابقه یا انگشت‌نگاری دارم؟</div>
+                <div class="faq-answer">
+                    <p>در صورت داشتن سوءسابقه نزد مراجع انتظامی یا سوابق پناهندگی بین‌المللی، امکان پذیرش پرونده وجود ندارد. اگر درباره وضعیت خود تردید دارید، شرایط‌تان را رایگان بررسی کنید.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ اگر پاسپورت دارم؟</div>
+                <div class="faq-answer">
+                    <p>صرف داشتن پاسپورت مانع اقدام نیست. اگر پاسپورت سفید دارید و انگشت‌نگاری نشده‌اید، می‌توانید اقدام کنید. در غیر این صورت پرونده جداگانه بررسی می‌شود.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">❓ آیا نیاز به مراجعه حضوری دارم؟</div>
+                <div class="faq-answer">
+                    <p>در بیشتر موارد فقط ۱ تا ۲ مرتبه حضور در استان تهران برای انگشت‌نگاری یا عکس شناسنامه لازم است. نیازی به پیگیری دائمی نیست — کارهای فنی توسط متخصصان انجام می‌شود.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">👤 درباره ما</div>
+                <div class="faq-answer">
+                    <p>من حمیدرضا سلیمی</p>
+                    <p>فارغ‌التحصیل رشته علوم ارتباطات اجتماعی</p>
+                    <br>
+                    <p>با تجربه در روابط عمومی و مدیریت ارتباطات، با تعملات متعدد و جلسات سازنده؛ افرادی را به عنوان کارگروه جهت رسیدن به این اهداف گردهم اوردم تا با بهرمندی از توانایی و دانش و همکاری جمعی موفق مسیر را برای متقاضیان تسهیل نماییم.</p>
+                    <br>
+                    <p><strong>من نقطه اتصال شما با کارگروه هستم.</strong></p>
+                    <br>
+                    <p>ما وکیل و یا مشاور تخصصی نیستیم، هیچگونه ارتباط سازمانی با ادارات ثبت احوال و نهادهای دولتی نداریم و طبق قوانین و مقررات و ضوابط جمهوری اسلامی ایران فعالیت میکنیم.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">📞 ارتباط با ما</div>
+                <div class="faq-answer">
+                    <p>واتساپ، مسیر اصلی ارتباط ماست. درخواست شما باید از طریق واتساپ ارسال شود.</p>
+                    <br>
+                    <p>پس از احراز شرایط و تصمیم قطعی، امکان ملاقات حضوری فراهم است و به شما اطلاع‌رسانی خواهد شد.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">📌 نکات مهم ۱</div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>لطفاً ارتباط خود را از طریق واتساپ برقرار کنید و از ارسال پیام‌های پراکنده در اینستاگرام یا سایر پیام‌رسان‌ها پرهیز کنید تا سوابق گفتگو برای به یاد داشتن شما حفظ شود.</li>
+                        <li>ترافیک کاری ممکن است باعث تأخیر در پاسخگویی شود. این تأخیر هرگز به معنای نادیده گرفتن پیام شما نیست. افرادی پیش از شما در نوبت هستند.</li>
+                        <li>ویس طولانی نفرستید؛ مگر در موارد خاص و ضروری.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">📌 نکات مهم ۲</div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>درخواست خود را در یک پیام کامل و منسجم ارسال کنید.</li>
+                        <li>سوالاتی که در این راهنما پاسخ داده شده است را مجدداً نپرسید.</li>
+                        <li>اگر تماسی از طرف ما بی‌پاسخ ماند، مکرر تماس نگیرید — در صورت نیاز دوباره با شما تماس گرفته می‌شود.</li>
+                        <li>پس از پذیرش درخواست، مسئولیت شما بسیار محدود است. بیشتر امور به کارگروه سپرده شده و نیازی به پیگیری روزانه ندارید. با آرامش زندگی کنید — پیگیری کار بر عهده ماست.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-card fade-in">
+            <h2 class="cta-title">آماده‌ای بدانی شرایطت برای دریافت شناسنامه تأیید می‌شود یا نه؟ 🤔</h2>
+            <p class="cta-text">
+                همین حالا می‌توانی از طریق پشتیبانی درخواست بدهی.
+                <br><br>
+                اگر پرونده تأیید شد، قدم به قدم کنارت هستیم.
+                <br>اگر تأیید نشد، هیچ تعهدی به تو تحمیل نمی‌شود.
+            </p>
+            <p class="cta-conclusion">پس هیچ دلیلی برای عقب انداختن وجود ندارد. 🚀</p>
+            <button class="btn btn-primary" onclick="openModal()">بررسی پرونده من 📝</button>
+        </section>
+
+        <footer class="footer">
+            <p>📞 پشتیبانی: <a onclick="openModal()">واتساپ</a></p>
+            <p class="footer-disclaimer">
+                این وب‌سایت خدمات مشاوره‌ای و پیگیری امور ثبتی ارائه می‌دهد.
+                <br>© تمامی حقوق محفوظ است.
+            </p>
+        </footer>
+
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal()" aria-label="بستن فرم">✕</button>
+                <span class="modal-header-title">فرم بررسی شرایط</span>
+            </div>
+            
+            <form id="leadForm">
+                <div class="form-group">
+                    <label for="name">نام و نام خانوادگی *</label>
+                    <input type="text" id="name" name="name" placeholder="نام و نام خانوادگی شما" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">سن *</label>
+                    <input type="number" id="age" name="age" placeholder="مثلاً ۲۸" required inputmode="numeric" min="1" max="120">
+                </div>
+                
+                <div class="form-group">
+                    <label for="residence">محل اقامت *</label>
+                    <input type="text" id="residence" name="residence" placeholder="شهر یا استان محل سکونت شما" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>شبیه کدام مورد هستید؟ *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="similarity" value="زاهدانی" required> زاهدانی</label>
+                        <label><input type="radio" name="similarity" value="افغانستانی"> افغانستانی</label>
+                        <label><input type="radio" name="similarity" value="ایرانی"> ایرانی</label>
+                        <label><input type="radio" name="similarity" value="سایر"> سایر</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>مدارک هویتی فعلی شما چیست؟ * <span style="font-size:14px; color:#7F8C8D; font-weight:500;">(حداکثر ۳ مورد)</span></label>
+                    <div class="checkbox-group" id="currentDocGroup">
+                        <label><input type="checkbox" name="currentDoc" value="کارت آمایش"> کارت آمایش</label>
+                        <div class="conditional-field" id="amayeshDetailField">
+                            <label for="amayeshDetail">نوع کارت آمایش خود را ذکر کنید *</label>
+                            <input type="text" id="amayeshDetail" name="amayeshDetail" placeholder="مثلاً: کارت آمایش ۱۹">
+                        </div>
+                        <label><input type="checkbox" name="currentDoc" value="اقامتی"> اقامتی</label>
+                        <label><input type="checkbox" name="currentDoc" value="وضعیتی"> وضعیتی</label>
+                        <label><input type="checkbox" name="currentDoc" value="سرشماری"> سرشماری</label>
+                        <label><input type="checkbox" name="currentDoc" value="پناهنده (سازمان مللی)"> پناهنده (سازمان مللی)</label>
+                        <label><input type="checkbox" name="currentDoc" value="تذکره الکترونیک"> تذکره الکترونیک</label>
+                        <label><input type="checkbox" name="currentDoc" value="پاسپورت با انگشت‌نگاری"> پاسپورت با انگشت‌نگاری</label>
+                        <label><input type="checkbox" name="currentDoc" value="پاسپورت بدون انگشت نگاری"> پاسپورت بدون انگشت نگاری</label>
+                        <label><input type="checkbox" name="currentDoc" value="فاقد مدارک هویتی"> فاقد مدارک هویتی</label>
+                        <label><input type="checkbox" name="currentDoc" value="سایر"> سایر</label>
+                        <div class="conditional-field" id="otherDocDetailField">
+                            <label for="otherDocDetail">مدرک هویتی خود را شرح دهید *</label>
+                            <input type="text" id="otherDocDetail" name="otherDocDetail" placeholder="شرح مدرک هویتی دیگر">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>وضعیت پدر *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="fatherAlive" value="در قید حیات" required> در قید حیات</label>
+                        <label><input type="radio" name="fatherAlive" value="فوت شده"> فوت شده</label>
+                    </div>
+                    <div class="conditional-field" id="fatherIranField">
+                        <label>آیا پدر شما در ایران زندگی می‌کند؟ *</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="fatherIran" value="بله"> بله</label>
+                            <label><input type="radio" name="fatherIran" value="خیر"> خیر</label>
+                        </div>
+                    </div>
+                    <div class="conditional-field" id="fatherDocField">
+                        <label>مدارک هویتی پدر شما کدام است؟ *</label>
+                        <div class="radio-group" id="fatherDocGroup">
+                            <label><input type="radio" name="fatherDoc" value="کارت آمایش"> کارت آمایش</label>
+                            <label><input type="radio" name="fatherDoc" value="اقامتی"> اقامتی</label>
+                            <label><input type="radio" name="fatherDoc" value="وضعیتی"> وضعیتی</label>
+                            <label><input type="radio" name="fatherDoc" value="سرشماری"> سرشماری</label>
+                            <label><input type="radio" name="fatherDoc" value="سازمان مللی"> سازمان مللی</label>
+                            <label><input type="radio" name="fatherDoc" value="تذکره الکترونیک"> تذکره الکترونیک</label>
+                            <label><input type="radio" name="fatherDoc" value="پاسپورت با انگشت‌نگاری"> پاسپورت با انگشت‌نگاری</label>
+                            <label><input type="radio" name="fatherDoc" value="پاسپورت بدون انگشت نگاری"> پاسپورت بدون انگشت نگاری</label>
+                            <label><input type="radio" name="fatherDoc" value="فاقد مدارک هویتی"> فاقد مدارک هویتی</label>
+                            <label><input type="radio" name="fatherDoc" value="سایر"> سایر</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>وضعیت مادر *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="motherAlive" value="در قید حیات" required> در قید حیات</label>
+                        <label><input type="radio" name="motherAlive" value="فوت شده"> فوت شده</label>
+                    </div>
+                    <div class="conditional-field" id="motherIranField">
+                        <label>آیا مادر شما در ایران زندگی می‌کند؟ *</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="motherIran" value="بله"> بله</label>
+                            <label><input type="radio" name="motherIran" value="خیر"> خیر</label>
+                        </div>
+                    </div>
+                    <div class="conditional-field" id="motherDocField">
+                        <label>مدارک هویتی مادر شما کدام است؟ *</label>
+                        <div class="radio-group" id="motherDocGroup">
+                            <label><input type="radio" name="motherDoc" value="کارت آمایش"> کارت آمایش</label>
+                            <label><input type="radio" name="motherDoc" value="اقامتی"> اقامتی</label>
+                            <label><input type="radio" name="motherDoc" value="وضعیتی"> وضعیتی</label>
+                            <label><input type="radio" name="motherDoc" value="سرشماری"> سرشماری</label>
+                            <label><input type="radio" name="motherDoc" value="سازمان مللی"> سازمان مللی</label>
+                            <label><input type="radio" name="motherDoc" value="تذکره الکترونیک"> تذکره الکترونیک</label>
+                            <label><input type="radio" name="motherDoc" value="پاسپورت با انگشت‌نگاری"> پاسپورت با انگشت‌نگاری</label>
+                            <label><input type="radio" name="motherDoc" value="پاسپورت بدون انگشت نگاری"> پاسپورت بدون انگشت نگاری</label>
+                            <label><input type="radio" name="motherDoc" value="فاقد مدارک هویتی"> فاقد مدارک هویتی</label>
+                            <label><input type="radio" name="motherDoc" value="سایر"> سایر</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>وضعیت تاهل *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="maritalStatus" value="متاهل" required> متاهل</label>
+                        <label><input type="radio" name="maritalStatus" value="مجرد"> مجرد</label>
+                    </div>
+                    <div class="conditional-field" id="spouseDocField">
+                        <label>مدارک هویتی همسر شما کدام است؟ *</label>
+                        <div class="radio-group" id="spouseDocGroup">
+                            <label><input type="radio" name="spouseDoc" value="کارت آمایش"> کارت آمایش</label>
+                            <label><input type="radio" name="spouseDoc" value="اقامتی"> اقامتی</label>
+                            <label><input type="radio" name="spouseDoc" value="وضعیتی"> وضعیتی</label>
+                            <label><input type="radio" name="spouseDoc" value="سرشماری"> سرشماری</label>
+                            <label><input type="radio" name="spouseDoc" value="سازمان مللی"> سازمان مللی</label>
+                            <label><input type="radio" name="spouseDoc" value="تذکره الکترونیک"> تذکره الکترونیک</label>
+                            <label><input type="radio" name="spouseDoc" value="پاسپورت با انگشت‌نگاری"> پاسپورت با انگشت‌نگاری</label>
+                            <label><input type="radio" name="spouseDoc" value="پاسپورت بدون انگشت نگاری"> پاسپورت بدون انگشت نگاری</label>
+                            <label><input type="radio" name="spouseDoc" value="فاقد مدارک هویتی"> فاقد مدارک هویتی</label>
+                            <label><input type="radio" name="spouseDoc" value="سایر"> سایر</label>
+                        </div>
+                        <div class="conditional-field" id="childrenCountField">
+                            <label>تعداد فرزندان *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="childrenCount" value="فاقد فرزند"> فاقد فرزند</label>
+                                <label><input type="radio" name="childrenCount" value="یک فرزند"> یک فرزند</label>
+                                <label><input type="radio" name="childrenCount" value="دو فرزند"> دو فرزند</label>
+                                <label><input type="radio" name="childrenCount" value="بیش از دو فرزند"> بیش از دو فرزند</label>
+                            </div>
+                        </div>
+                        <div class="conditional-field" id="childrenActionField">
+                            <label>آیا برای شناسنامه فرزندان اقدام کرده اید؟ *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="childrenAction" value="بله"> بله</label>
+                                <label><input type="radio" name="childrenAction" value="خیر"> خیر</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary form-submit-btn">ثبت درخواست بررسی شرایط</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">🎉</div>
+        <div class="success-title">درخواست شما ثبت شد</div>
+        <div class="success-text">فرصت خوبی در پیش است، به زودی با شما تماس می‌گیریم.</div>
+    </div>
+
+    <button class="whatsapp-float" onclick="openModal()" title="پشتیبانی واتساپ">
+        <svg viewBox="0 0 24 24" fill="#FFFFFF" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </button>
+
+    <script>
+        const reviewNumberElement = document.getElementById('liveReviewNumber');
+        let currentReviewNumber = 15;
+
+        function getTehranHour() {
+            const now = new Date();
+            const tehranTime = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Tehran' }));
+            return tehranTime.getHours();
+        }
+
+        function getReviewRange() {
+            const hour = getTehranHour();
+            if ((hour >= 0 && hour < 11) || (hour >= 15 && hour < 17)) {
+                return { min: 3, max: 11 };
+            } else {
+                return { min: 15, max: 29 };
+            }
+        }
+
+        function updateReview() {
+            const range = getReviewRange();
+            const change = Math.floor(Math.random() * 5) - 2;
+            currentReviewNumber = Math.max(range.min, Math.min(range.max, currentReviewNumber + change));
+            reviewNumberElement.textContent = currentReviewNumber;
+        }
+
+        updateReview();
+        setInterval(updateReview, 4 * 60 * 1000);
+
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const answer = faqItem.querySelector('.faq-answer');
+                const isActive = faqItem.classList.contains('active');
+                
+                if (isActive) {
+                    faqItem.classList.remove('active');
+                    answer.style.maxHeight = '0px';
+                } else {
+                    faqItem.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        function openModal() {
+            document.getElementById('modalOverlay').classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('modalOverlay').classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.getElementById('modalOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        window.addEventListener('popstate', function(e) {
+            if (document.getElementById('modalOverlay').classList.contains('show')) {
+                closeModal();
+                history.pushState(null, '', window.location.pathname);
+            }
+        });
+
+        history.pushState(null, '', window.location.pathname);
+
+        const currentDocCheckboxes = document.querySelectorAll('input[name="currentDoc"]');
+        const amayeshDetailField = document.getElementById('amayeshDetailField');
+        const otherDocDetailField = document.getElementById('otherDocDetailField');
+        
+        const fatherAliveRadios = document.querySelectorAll('input[name="fatherAlive"]');
+        const fatherIranField = document.getElementById('fatherIranField');
+        const fatherIranRadios = document.querySelectorAll('input[name="fatherIran"]');
+        const fatherDocField = document.getElementById('fatherDocField');
+        
+        const motherAliveRadios = document.querySelectorAll('input[name="motherAlive"]');
+        const motherIranField = document.getElementById('motherIranField');
+        const motherIranRadios = document.querySelectorAll('input[name="motherIran"]');
+        const motherDocField = document.getElementById('motherDocField');
+        
+        const maritalStatusRadios = document.querySelectorAll('input[name="maritalStatus"]');
+        const spouseDocField = document.getElementById('spouseDocField');
+        const childrenCountField = document.getElementById('childrenCountField');
+        const childrenActionField = document.getElementById('childrenActionField');
+
+        const MAX_CURRENT_DOCS = 3;
+
+        function toggleField(field, shouldShow) {
+            if (shouldShow) {
+                field.classList.add('show');
+                const inputs = field.querySelectorAll('input, select, textarea');
+                inputs.forEach(input => {
+                    if (input.type !== 'radio' && input.type !== 'checkbox') {
+                        input.required = true;
+                    }
+                });
+            } else {
+                field.classList.remove('show');
+                const inputs = field.querySelectorAll('input, select, textarea');
+                inputs.forEach(input => {
+                    input.required = false;
+                    if (input.type === 'radio' || input.type === 'checkbox') {
+                        input.checked = false;
+                    } else {
+                        input.value = '';
+                    }
+                });
+            }
+        }
+
+        function updateCurrentDocLimit() {
+            const checkedCount = document.querySelectorAll('input[name="currentDoc"]:checked').length;
+            currentDocCheckboxes.forEach(checkbox => {
+                if (!checkbox.checked && checkedCount >= MAX_CURRENT_DOCS) {
+                    checkbox.disabled = true;
+                    checkbox.closest('label').classList.add('disabled');
+                } else {
+                    checkbox.disabled = false;
+                    checkbox.closest('label').classList.remove('disabled');
+                }
+            });
+        }
+
+        function checkCurrentDocSelections() {
+            let hasAmayesh = false;
+            let hasOther = false;
+            
+            currentDocCheckboxes.forEach(checkbox => {
+                if (checkbox.checked) {
+                    if (checkbox.value === 'کارت آمایش') {
+                        hasAmayesh = true;
+                    }
+                    if (checkbox.value === 'سایر') {
+                        hasOther = true;
+                    }
+                }
+            });
+            
+            toggleField(amayeshDetailField, hasAmayesh);
+            toggleField(otherDocDetailField, hasOther);
+            updateCurrentDocLimit();
+        }
+
+        currentDocCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', checkCurrentDocSelections);
+        });
+
+        fatherAliveRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                const isAlive = this.value === 'در قید حیات';
+                toggleField(fatherIranField, isAlive);
+                toggleField(fatherDocField, false);
+            });
+        });
+
+        fatherIranRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                const isInIran = this.value === 'بله';
+                toggleField(fatherDocField, isInIran);
+            });
+        });
+
+        motherAliveRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                const isAlive = this.value === 'در قید حیات';
+                toggleField(motherIranField, isAlive);
+                toggleField(motherDocField, false);
+            });
+        });
+
+        motherIranRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                const isInIran = this.value === 'بله';
+                toggleField(motherDocField, isInIran);
+            });
+        });
+
+        maritalStatusRadios.forEach(radio => {
+            radio.addEventListener('change', function() {
+                const isMarried = this.value === 'متاهل';
+                toggleField(spouseDocField, isMarried);
+                toggleField(childrenCountField, isMarried);
+                toggleField(childrenActionField, false);
+            });
+        });
+
+        document.querySelectorAll('input[name="childrenCount"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const selectedValue = this.value;
+                const hasChildren = selectedValue !== 'فاقد فرزند';
+                toggleField(childrenActionField, hasChildren);
+            });
+        });
+
+        function getCheckedValues(name) {
+            const checkboxes = document.querySelectorAll(`input[name="${name}"]:checked`);
+            const values = [];
+            checkboxes.forEach(checkbox => {
+                values.push(checkbox.value);
+            });
+            return values;
+        }
+
+        function getRadioValue(name) {
+            const radio = document.querySelector(`input[name="${name}"]:checked`);
+            return radio ? radio.value : '';
+        }
+
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const currentDocs = getCheckedValues('currentDoc');
+            if (currentDocs.length === 0) {
+                alert('لطفاً حداقل یک مورد از مدارک هویتی فعلی خود را انتخاب کنید.');
+                return;
+            }
+            if (currentDocs.length > MAX_CURRENT_DOCS) {
+                alert('حداکثر می‌توانید ۳ مورد از مدارک هویتی فعلی خود را انتخاب کنید.');
+                return;
+            }
+            
+            const fatherAlive = getRadioValue('fatherAlive');
+            if (fatherAlive === 'در قید حیات') {
+                const fatherIran = getRadioValue('fatherIran');
+                if (fatherIran === 'بله') {
+                    const fatherDoc = getRadioValue('fatherDoc');
+                    if (!fatherDoc) {
+                        alert('لطفاً یک مورد از مدارک هویتی پدر را انتخاب کنید.');
+                        return;
+                    }
+                }
+            }
+            
+            const motherAlive = getRadioValue('motherAlive');
+            if (motherAlive === 'در قید حیات') {
+                const motherIran = getRadioValue('motherIran');
+                if (motherIran === 'بله') {
+                    const motherDoc = getRadioValue('motherDoc');
+                    if (!motherDoc) {
+                        alert('لطفاً یک مورد از مدارک هویتی مادر را انتخاب کنید.');
+                        return;
+                    }
+                }
+            }
+            
+            const maritalStatus = getRadioValue('maritalStatus');
+            if (maritalStatus === 'متاهل') {
+                const spouseDoc = getRadioValue('spouseDoc');
+                if (!spouseDoc) {
+                    alert('لطفاً یک مورد از مدارک هویتی همسر را انتخاب کنید.');
+                    return;
+                }
+                const childrenCount = getRadioValue('childrenCount');
+                if (!childrenCount) {
+                    alert('لطفاً تعداد فرزندان را مشخص کنید.');
+                    return;
+                }
+                if (childrenCount !== 'فاقد فرزند') {
+                    const childrenAction = getRadioValue('childrenAction');
+                    if (!childrenAction) {
+                        alert('لطفاً مشخص کنید آیا برای شناسنامه فرزندان اقدام کرده‌اید.');
+                        return;
+                    }
+                }
+            }
+            
+            const name = document.getElementById('name').value.trim();
+            const age = document.getElementById('age').value.trim();
+            const residence = document.getElementById('residence').value.trim();
+            const similarity = getRadioValue('similarity');
+            
+            const fatherIran = getRadioValue('fatherIran');
+            const fatherDoc = getRadioValue('fatherDoc');
+            
+            const motherIran = getRadioValue('motherIran');
+            const motherDoc = getRadioValue('motherDoc');
+            
+            const spouseDoc = getRadioValue('spouseDoc');
+            const childrenCount = getRadioValue('childrenCount');
+            const childrenAction = getRadioValue('childrenAction');
+            
+            let message = `با سلام و احترام،\n\n`;
+            message += `درخواست بررسی شرایط دریافت شناسنامه به شرح ذیل می‌باشد:\n\n`;
+            
+            message += `نام و نام خانوادگی: ${name}\n`;
+            message += `سن: ${age} سال\n`;
+            message += `محل اقامت: ${residence}\n`;
+            message += `شباهت به: ${similarity}\n\n`;
+            
+            let docsDisplay = currentDocs.map(doc => {
+                if (doc === 'کارت آمایش') {
+                    const amayeshDetail = document.getElementById('amayeshDetail').value.trim();
+                    return `${doc} (${amayeshDetail})`;
+                }
+                if (doc === 'سایر') {
+                    const otherDocDetail = document.getElementById('otherDocDetail').value.trim();
+                    return `${doc} (${otherDocDetail})`;
+                }
+                if (doc === 'تذکره الکترونیک') {
+                    return `❌ تذکره الکترونیک`;
+                }
+                return doc;
+            });
+            message += `مدارک هویتی فعلی:\n${docsDisplay.join('\n')}\n\n`;
+            
+            message += `وضعیت پدر: ${fatherAlive}\n`;
+            if (fatherAlive === 'در قید حیات') {
+                message += `سکونت پدر در ایران: ${fatherIran}\n`;
+                if (fatherIran === 'بله') {
+                    let fatherDocDisplay = fatherDoc;
+                    if (fatherDoc === 'تذکره الکترونیک') {
+                        fatherDocDisplay = `❌ تذکره الکترونیک`;
+                    }
+                    message += `مدرک پدر: ${fatherDocDisplay}\n`;
+                }
+            }
+            message += `\n`;
+            
+            message += `وضعیت مادر: ${motherAlive}\n`;
+            if (motherAlive === 'در قید حیات') {
+                message += `سکونت مادر در ایران: ${motherIran}\n`;
+                if (motherIran === 'بله') {
+                    let motherDocDisplay = motherDoc;
+                    if (motherDoc === 'تذکره الکترونیک') {
+                        motherDocDisplay = `❌ تذکره الکترونیک`;
+                    }
+                    message += `مدرک مادر: ${motherDocDisplay}\n`;
+                }
+            }
+            message += `\n`;
+            
+            message += `وضعیت تاهل: ${maritalStatus}\n`;
+            if (maritalStatus === 'متاهل') {
+                let spouseDocDisplay = spouseDoc;
+                if (spouseDoc === 'تذکره الکترونیک') {
+                    spouseDocDisplay = `❌ تذکره الکترونیک`;
+                }
+                message += `مدرک همسر: ${spouseDocDisplay}\n`;
+                message += `تعداد فرزندان: ${childrenCount}\n`;
+                if (childrenCount !== 'فاقد فرزند') {
+                    message += `اقدام برای شناسنامه فرزندان: ${childrenAction}\n`;
+                }
+            }
+            
+            message = encodeURIComponent(message);
+            
+            window.open(`https://wa.me/989303833007?text=${message}`, '_blank');
+            
+            closeModal();
+            
+            const successMsg = document.getElementById('successMessage');
+            successMsg.classList.add('show');
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 2000);
+            
+            document.getElementById('leadForm').reset();
+            
+            toggleField(amayeshDetailField, false);
+            toggleField(otherDocDetailField, false);
+            toggleField(fatherIranField, false);
+            toggleField(fatherDocField, false);
+            toggleField(motherIranField, false);
+            toggleField(motherDocField, false);
+            toggleField(spouseDocField, false);
+            toggleField(childrenCountField, false);
+            toggleField(childrenActionField, false);
+            
+            updateCurrentDocLimit();
+        });
+    </script>
+
+</body>
+  </html>
